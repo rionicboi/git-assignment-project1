@@ -1,4 +1,4 @@
-# Project 1  (Main Version 2)
+# Project 1 (Resolved Version)
 
 ## New Section
 
