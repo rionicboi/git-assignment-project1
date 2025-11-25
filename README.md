@@ -1,4 +1,4 @@
-# Project 1  (Conflict Branch Version)
+# Project 1  (Conflict Branch Version 2)
 
 ## New Section
 
